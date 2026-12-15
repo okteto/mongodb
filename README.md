@@ -33,7 +33,7 @@ Set the following environment variables to configure the MongoDB database:
 
 - `MONGODB_PASSWORD` - Password of the `okteto` user (default: password)
 
-You can configure these using [Admin Variables](https://www.okteto.com/docs/admin/dashboard/#variables).
+You can configure these using [Admin Variables](https://www.okteto.com/docs/admin/admin-variables/).
 
 ### Database Access
 
